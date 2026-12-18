@@ -19,10 +19,11 @@
 
 const MATRIX_URL  = 'https://chat.procare-solutions.net';
 const ADMIN_USER  = 'admin';
-const ADMIN_PASS  = 'Matrix2026!JA';
+const secret = require('./matrix-secrets.cjs'); // tokens and passwords live outside this public repo
+const ADMIN_PASS  = secret('MATRIX_ADMIN_PASSWORD');
 
 const BOT_USERNAME    = 'denial-bot';
-const BOT_PASSWORD    = 'DenialBot2026!bapg';
+const BOT_PASSWORD    = secret('MATRIX_BOT_PASSWORD');
 const BOT_DISPLAYNAME = 'Denial Alert Bot';
 
 const ROOM_ALIAS  = 'denial-alert-BAPG';
