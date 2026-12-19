@@ -1,7 +1,8 @@
 'use strict';
 const MATRIX_URL   = 'https://chat.procare-solutions.net';
-const ADMIN_TOKEN  = 'syt_YWRtaW4_fuWfryWTFkAuhhUfLnYL_0NuKcy';
-const DEFAULT_PASS = 'ProCare2026!';
+const secret = require('./matrix-secrets.cjs'); // tokens and passwords live outside this public repo
+const ADMIN_TOKEN  = secret('MATRIX_ADMIN_TOKEN');
+const DEFAULT_PASS = secret('MATRIX_DEFAULT_PASSWORD');
 
 const USERS = [
   { username: 'alex',      displayName: 'Alex Narvaez' },

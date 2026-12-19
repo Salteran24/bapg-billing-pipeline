@@ -1,6 +1,7 @@
 'use strict';
 const MATRIX_URL  = 'https://chat.procare-solutions.net';
-const ADMIN_TOKEN = 'syt_YWRtaW4_fuWfryWTFkAuhhUfLnYL_0NuKcy';
+const secret = require('./matrix-secrets.cjs'); // tokens and passwords live outside this public repo
+const ADMIN_TOKEN = secret('MATRIX_ADMIN_TOKEN');
 const TARGET_USER = '@carmen:chat.procare-solutions.net';
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
